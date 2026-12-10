@@ -1,0 +1,7 @@
+order_id,customer_id,amount,order_date,status
+ORD-1001,CUST-01,250.50,2026-12-01,Completed
+ORD-1002,CUST-02,120.00,2026-12-02,pending
+ORD-1002,CUST-02,120.00,2026-12-02,pending
+ORD-1003,CUST-03,-45.00,2026-12-03,Cancelled
+,CUST-04,89.99,2026-12-04,Completed
+ORD-1005,CUST-05,abc,invalid-date,Shipped
