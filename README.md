@@ -33,16 +33,19 @@ curated_data.orders_clean     curated_data.orders_quarantine
 
 ```text
 bigquery-orders-curation-pipeline/
-├── README.md
 ├── LICENSE
+├── README.md
 ├── requirements.txt
+├── run_pipeline.sh          # End-to-end GCS -> BigQuery curation pipeline
 ├── data/
 │   └── orders_sample.csv
 ├── docs/
 │   ├── day-01.md
 │   └── day-02.md
-└── scripts/
-    └── curate_orders.py
+├── scripts/
+│   └── curate_orders.py
+└── sql/
+    └── curate_orders.sql    # BigQuery SQL normalization & clean/quarantine split
 ```
 
 - `data/orders_sample.csv` — Sample 6-row orders dataset containing valid records, an exact duplicate, a negative amount, a missing order ID, and malformed numeric/date strings.
