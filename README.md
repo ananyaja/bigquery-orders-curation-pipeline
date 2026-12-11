@@ -55,9 +55,18 @@ bigquery-orders-curation-pipeline/
 
 ## Quickstart (Bash + GoogleSQL Pipeline)
 
+All CSV files matched by the wildcard URI must share the same column schema (`order_id,customer_name,order_date,amount,status`).
+
+Shell
+
 ```shell
 chmod +x run_pipeline.sh
+
+# Default: ingest all matching CSVs under gs://industrial-gist-325210-raw-landing/orders/*.csv
 ./run_pipeline.sh
+
+# Optional: target a specific file or prefix
+./run_pipeline.sh "gs://industrial-gist-325210-raw-landing/orders/messy_orders.csv"
 ```
 
 ### Alternative: Python Runner (`orders_sample.csv`)
